@@ -1,0 +1,7 @@
+# Settings and excuses for the Shared rules check. Every key is optional:
+# https://github.com/Dematom1/oss-workflows/blob/main/shared-rules/README.md
+#
+# Name the test commands before adding a test file, or the file is flagged:
+# test_commands:
+#   - run: npm test
+#     files: ["test/**/*.test.js"]
